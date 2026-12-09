@@ -1,23 +1,81 @@
-<div align="center"> <table> <tr> <td valign="top" width="420"> <sub>RECRUITER SIGNAL BRIEF · khushichopra28</sub> <h1>Khushi Chopra</h1> <h2>Frontend or full-stack engineer</h2> <p>Building useful software and sharing the work in public.</p> <p><strong>● Building and sharing work in public</strong></p> <p><a href="https://github.com/khushichopra28">GitHub</a></p> </td> <td valign="middle" align="center" width="200"> <img src="https://github.com/khushichopra28.png?size=300" width="170" alt="Khushi Chopra"> </td> </tr> </table> </div>
-What teams can evaluate quickly
-<table> <tr> <td valign="top" width="260"> <h3>Role fit</h3> Frontend or full-stack engineer · JavaScript · CSS · HTML </td> <td valign="top" width="260"> <h3>Public proof</h3> 15 repositories · 3 stars </td> <td valign="top" width="260"> <h3>Momentum</h3> 64 contributions · 24 active days </td> </tr> </table>
-
-Building useful software and sharing the work in public.
-
-Proof at a glance
-<table> <tr> <td align="center"><strong>15</strong><br><sub>Repositories</sub></td> <td align="center"><strong>3</strong><br><sub>Stars</sub></td> <td align="center"><strong>64</strong><br><sub>Contributions</sub></td> <td align="center"><strong>3</strong><br><sub>Followers</sub></td> </tr> </table>
-
-Show Image
-
-Selected work
-<table> <tr> <td width="52%" valign="middle"> <img src="https://raw.githubusercontent.com/khushichopra28/khushichopra28/main/projects-list.svg" alt="Selected projects"> </td> <td valign="top"> <h3><a href="https://github.com/khushichopra28/the-reminder-you-need">the-reminder-you-need</a></h3> <p>A selected public project.</p> <p><sub>JavaScript · ⭐ 2 · 🍴 1</sub></p> <p><a href="https://github.com/khushichopra28/the-reminder-you-need">Read the repository →</a></p> </td> </tr> </table> <table> <tr> <td valign="top" width="200"> <h3><a href="https://github.com/khushichopra28/sofasogood-">sofasogood-</a></h3> <p>A selected public project.</p> <sub>JavaScript · ⭐ 0</sub> </td> <td valign="top" width="200"> <h3><a href="https://github.com/khushichopra28/SkilloDIY">SkilloDIY</a></h3> <p>A selected public project.</p> <sub>TypeScript · ⭐ 0</sub> </td> <td valign="top" width="200"> <h3><a href="https://github.com/khushichopra28/pen-fight">pen-fight</a></h3> <p>A selected public project.</p> <sub>JavaScript · ⭐ 0</sub> </td> </tr> </table>
-Technical toolkit
-
-Show Image
-
-<table> <tr> <td align="center"><strong>JavaScript</strong><br><sub>39% of public code</sub></td> <td align="center"><strong>CSS</strong><br><sub>21% of public code</sub></td> <td align="center"><strong>HTML</strong><br><sub>17% of public code</sub></td> <td align="center"><strong>TypeScript</strong><br><sub>16% of public code</sub></td> <td align="center"><strong>PLpgSQL</strong><br><sub>6% of public code</sub></td> </tr> </table>
-Consistency signal
-
-Show Image
-
-<table> <tr> <td valign="middle" width="400"> <h2>Let's talk about the next build</h2> Open to thoughtful teams, ambitious products, and useful engineering work. </td> <td valign="middle" align="center" width="200"> <a href="https://github.com/khushichopra28">GitHub</a> </td> </tr> </table> <div align="center"> <sub>Khushi Chopra · recruiter-ready profile</sub> </div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/khushichopra28/khushichopra28/main/runner.svg" width="100%" alt="A pixel cat running and jumping over cacti">
+</div>
+ 
+<h1 align="center">Hi, I'm Khushi 👋</h1>
+ 
+<p align="center">
+  Creative technologist · Frontend developer · Brand &amp; content strategist
+</p>
+ 
+<h2>About me</h2>
+ 
+<ul>
+  <li>🎨 I work in brand and social media by day, and build websites on the side through <b>VDigi Media House</b>.</li>
+  <li>🤖 I build fast by directing AI coding tools, then polish every detail myself.</li>
+  <li>🎮 I make 3D browser games for fun, like <b>Pen Fight</b>.</li>
+  <li>🌱 Always learning something new: right now it's interactive 3D on the web.</li>
+</ul>
+ 
+<h2>Tech stack</h2>
+ 
+<p>
+  <img src="https://img.shields.io/badge/HTML5-1a0b12?style=for-the-badge&logo=html5&logoColor=ff6fae" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1a0b12?style=for-the-badge&logo=css3&logoColor=ff6fae" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-1a0b12?style=for-the-badge&logo=javascript&logoColor=ff6fae" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-1a0b12?style=for-the-badge&logo=typescript&logoColor=ff6fae" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PostgreSQL-1a0b12?style=for-the-badge&logo=postgresql&logoColor=ff6fae" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Three.js-1a0b12?style=for-the-badge&logo=threedotjs&logoColor=ff6fae" alt="Three.js">
+  <img src="https://img.shields.io/badge/Git-1a0b12?style=for-the-badge&logo=git&logoColor=ff6fae" alt="Git">
+  <img src="https://img.shields.io/badge/Figma-1a0b12?style=for-the-badge&logo=figma&logoColor=ff6fae" alt="Figma">
+  <img src="https://img.shields.io/badge/Vercel-1a0b12?style=for-the-badge&logo=vercel&logoColor=ff6fae" alt="Vercel">
+</p>
+ 
+<h2>Projects</h2>
+ 
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">What it is</th>
+    <th align="left">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/khushichopra28/pen-fight"><b>pen-fight</b></a></td>
+    <td>A 3D school-bench pen-flicking game</td>
+    <td>JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/khushichopra28/SkilloDIY"><b>SkilloDIY</b></a></td>
+    <td>Event management portal</td>
+    <td>TypeScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/khushichopra28/wound-iq-"><b>wound-iq-</b></a></td>
+    <td>Landing site for an AI wound-intelligence product</td>
+    <td>HTML</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/khushichopra28/the-reminder-you-need"><b>the-reminder-you-need</b></a></td>
+    <td>JavaScript project · ⭐ 2</td>
+    <td>JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/khushichopra28/sofasogood-"><b>sofasogood-</b></a></td>
+    <td>JavaScript project</td>
+    <td>JavaScript</td>
+  </tr>
+</table>
+ 
+<h2>Let's connect</h2>
+ 
+<p>
+  <a href="https://github.com/khushichopra28"><img src="https://img.shields.io/badge/GitHub-1a0b12?style=for-the-badge&logo=github&logoColor=ff6fae" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1a0b12?style=for-the-badge&logo=linkedin&logoColor=ff6fae" alt="LinkedIn"></a>
+  <a href="https://instagram.com/YOUR-INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-1a0b12?style=for-the-badge&logo=instagram&logoColor=ff6fae" alt="Instagram"></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-1a0b12?style=for-the-badge&logo=gmail&logoColor=ff6fae" alt="Email"></a>
+</p>
+ 
+<p align="center">
+  <sub>Thanks for stopping by. Keep running. 🐾</sub>
+</p>
+ 
